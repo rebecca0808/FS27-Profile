@@ -1,0 +1,59 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+/* 清除浏览器默认样式，box-sizing: border-box盒子的大小不会变，增加border或margin，只会挤压content的大小，布局发生改变 */
+
+body {
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 1rem; 
+    /* rem: 相对根元素（root） html的font size来计算的 */
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+
+}
+
+header h1 {
+    margin-bottom: 0.5rem ;
+}
+
+.nav-list {
+    display: flex;
+    /* default flex-direction: row */
+    /* 布局用的最多是flex box */
+    list-style-type: none;
+    justify-content: center;
+    /* justify-content: 设置主轴方向布局 */
+    gap: 1rem;
+    /* 每个item之间自动会有1rem间距 */
+}
+
+.nav-list a {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+
+}
+
+.nav-list a:hover,
+.nav-list a:focus {
+    outline-offset: 2px;
+    outline-color: #0077cc;
+    outline-style: solid;
+    /* 支持无障碍，键盘focus时能看到聚焦状态 */
+}
+
+.hero {
+    background-color: #e0eaff;
+    padding: 2rem 1rem;
+    margin-top: 1rem;
+    text-align: center;
+    border-radius: 8px;
+}
